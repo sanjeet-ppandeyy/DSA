@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 class Solution {
     public int helper(int i, int[] arr, int k, int[] dp){
         if(i >= arr.length) return 0;
