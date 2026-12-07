@@ -9,12 +9,15 @@ class Solution {
         return dp[i] = Math.max(take,skip);
     }
     public int findIdx(int i,int[][] arr,int val){
+        int lo = i;
+        int hi = arr.length-1;
         int idx = arr.length;
-        for(int j=i; j<arr.length;j++){
-            if(arr[j][0] >= val){
-                idx = j;
-                break;
-            }
+        while(lo <= hi){
+            int mid = lo + (hi-lo)/2;
+            if(arr[mid][0] >= val){
+                idx = mid;
+                hi = mid - 1;
+            }else lo = mid + 1;
         }
         return idx;
     }
