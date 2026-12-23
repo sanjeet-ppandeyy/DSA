@@ -21,6 +21,6 @@ class Solution {
             }
         }
 
-        return (int) ans;
+        return ans;
     }
 }
